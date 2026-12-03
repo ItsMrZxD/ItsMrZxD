@@ -1,4 +1,4 @@
-Self-taught engineer. I build small, dependency-light tools.
+Self-taught engineer. I build small, dependency-light tools or whatever I feel like doing that day, lol.
 
 ## Best projects
 
