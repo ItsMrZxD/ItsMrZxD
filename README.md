@@ -1,4 +1,6 @@
-Self-taught engineer. I build small, dependency-light tools or whatever I feel like doing that day, lol.
+Self-taught software engineer focused on building complex software systems.
+
+My main interests include C++, Python, systems engineering, simulation, and autonomous systems.
 
 ## Best projects
 
