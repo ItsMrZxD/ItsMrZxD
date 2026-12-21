@@ -5,7 +5,7 @@ My main interests include C++, Python, systems engineering, simulation, and auto
 ## Best projects
 
 - [Flylet](https://github.com/ItsMrZxD/Flylet): Windows volume, brightness and media pop-ups, on the [Microsoft Store](https://apps.microsoft.com/detail/9NPSS6NW7T23).
-- [AEROWEAVE](https://github.com/ItsMrZxD/aeroweave): a virtual lab for testing autonomous drone and swarm algorithms — simulate failures, defend a zone, and prove it before you fly.
+- [AEROWEAVE](https://github.com/ItsMrZxD/aeroweave): a virtual lab for testing autonomous drone and swarm algorithms. Simulatesimulate failures, defend a zone, and prove it before you fly.
 - [betaflight-blackbox-parser](https://github.com/ItsMrZxD/betaflight-blackbox-parser): reads FPV drone flight logs and reports what happened.
 
 ## Contact
