@@ -10,7 +10,7 @@ My main interests include C++, Python, systems engineering, simulation, and auto
 
 ## Contact
 
-Open to IT support, junior developer and freelance work.
+Looking for a remote junior developer or support engineer job. Also open to freelance work.
 
 Email: OzzLand.Dev@gmail.com
 
